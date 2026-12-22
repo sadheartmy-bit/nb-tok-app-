@@ -1,5 +1,5 @@
 name: nb_tok
-description: NB TOK - Global Real-Time Social Video & Wallet App
+description: NB TOK - Short Video, Photo & Shayari Social App
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -10,13 +10,19 @@ dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.6
+  # Database & Auth
   supabase_flutter: ^2.5.6
+  # Media & Super Fast Video Player
   video_player: ^2.8.6
-  cached_network_image: ^3.3.1
   image_picker: ^1.1.2
+  cached_network_image: ^3.3.1
+  # Monetization & Ads
+  google_mobile_ads: ^5.1.0
+  # Network, Sharing & Utils
   http: ^1.2.1
   share_plus: ^9.0.0
-  google_fonts: ^6.2.1
+  intl: ^0.19.0
+  shared_preferences: ^2.2.3
 
 dev_dependencies:
   flutter_test:
